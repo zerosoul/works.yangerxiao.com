@@ -1,5 +1,14 @@
 [
     {
+        "name": "glancea.day",
+        "title": "每日一瞅",
+        "link": "https://glancea.day",
+        "intro": "浏览器工具栏里的农历日历：节气、宜忌、放假调休一眼看清。问一句「15 个工作日后是哪天」「离春节还有几天」，答案直接标在月历上。支持 Chrome、Firefox，也有网页版。",
+        "mobile": true,
+        "cover": "https://glancea.day/og.png",
+        "logo": "https://glancea.day/icon-192.png"
+    },
+    {
         "name": "motion-games",
         "title": "动动乐园",
         "link": "https://dongdongpark.com",
