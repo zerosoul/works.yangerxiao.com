@@ -27,6 +27,15 @@
         "logo": "https://dongdongpark.com/icon-192.png"
     },
     {
+        "name": "aiease",
+        "title": "AIEase",
+        "link": "https://aiease.life",
+        "intro": "生活小事，AI 轻松搞定。79 个小工具，一个只办一件事：做证件照、修老照片、看懂合同和化验单、写文案、做海报，做完就能直接用。还有浏览器插件，看网页时随手就能办。",
+        "mobile": true,
+        "cover": "https://aiease.life/examples/pet-portrait/out-en.webp",
+        "logo": "https://aiease.life/icon-192.png"
+    },
+    {
         "name": "edensign",
         "title": "Edensign",
         "link": "https://edensign.io",
