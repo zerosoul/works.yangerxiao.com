@@ -1,5 +1,14 @@
 [
     {
+        "name": "sinqi.ai",
+        "title": "sinqi.ai",
+        "link": "https://sinqi.ai",
+        "intro": "一个故事，N 种打开方式。把世界各地的经典故事忠实地重讲给孩子听：能看绘本，也能闭上眼睛听，中文英文随时切换。家人念一分钟，就能用他们的声音来讲故事。",
+        "mobile": true,
+        "cover": "https://sinqi.ai/stories/dotting-the-dragons-eyes/og.jpg",
+        "logo": "https://sinqi.ai/icon-192.png"
+    },
+    {
         "name": "glancea.day",
         "title": "每日一瞅",
         "link": "https://glancea.day",
